@@ -1,0 +1,80 @@
+// Programmer for dhtSIMPLE8 map (Logica-Sandbox).
+// Layer: 1 (programming interface layer).
+// Put the keyboard cursor on cell (101, 214) - the leftmost ADDR switch (a7) - before RUN.
+// Interface row (layer 1, y = 214):
+//   cols 101..108 = address a7..a0 (power block = 1, MSB left)
+//   cols 109..116 = data    d7..d0 (power block = 1, MSB left)
+//   col  121      = PROG switch (backed by peg at 121,213)
+//   col  125      = CLK write pulse
+// The file must contain one byte per line as 8 characters '0'/'1', MSB first.
+
+OPENFILE "data/scripts/simple8_demo.txt"
+
+int line = 0
+int i
+int bit
+int addr = 0
+int val
+int cond
+
+procedure toggle_prog {
+    right 20
+    block = get
+    if (block == 5) remove
+    if (block == 0) set 5
+    left 20
+    sleep_ticks 5
+return
+}
+
+procedure write_addr {
+    i = 7
+    loop:
+    val = addr >> i
+    val = val & 1
+    if (val == 1) set 5
+    right
+    i = i - 1
+    if (i >= 0) goto loop
+return
+}
+
+toggle_prog
+
+main_loop:
+if (FILE[line][0] == -1) goto done
+
+write_addr
+
+bit = 0
+i = 0
+data_loop:
+if (FILE[line][bit] == 1) set 5
+right
+i = i + 1
+bit = bit + 1
+if (i < 8) goto data_loop
+
+// cursor is at col 117 (offset 16); CLK switch is at offset 24
+right 8
+set 5
+sleep_ticks 30
+remove
+
+// clear cells 23..0; cursor is currently at offset 24
+i = 0
+clear_loop:
+left
+remove
+i = i + 1
+if (i < 24) goto clear_loop
+
+addr = addr + 1
+line = line + 1
+sleep_ticks 3
+goto main_loop
+
+done:
+// let program memory settle at address 0 with all switches cleared
+sleep_ticks 800
+toggle_prog

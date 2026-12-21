@@ -604,6 +604,50 @@
       }
     }
   ],
+  "scripts": [
+    {
+      "id": "Programmer16",
+      "name": "Programmer16",
+      "title": "Programmer16",
+      "description": "Скрипт-программатор для карты dhtRISC8: загружает бинарный файл программатора в память через интерфейс dhtRISC8.",
+      "author": "DaHataaa",
+      "tags": [
+        "script",
+        "programmer",
+        "dhtRISC8"
+      ],
+      "file": "scripts/Programmer16.logicscript",
+      "size": 1240,
+      "sha256": "f43668aa55f21085629322879fb4e630c01c1a52e99834057105088deae23bec",
+      "version": 1,
+      "updated": "2026-12-22",
+      "preview": "previews/scripts/Programmer16.png",
+      "stats": {
+        "lines": 100
+      }
+    },
+    {
+      "id": "Programmer8",
+      "name": "Programmer8",
+      "title": "Programmer8",
+      "description": "Скрипт-программатор для карты dhtSIMPLE8: записывает байты из simple8_demo.txt в память, переключая адрес и данные на слое программирования.",
+      "author": "DaHataaa",
+      "tags": [
+        "script",
+        "programmer",
+        "dhtSIMPLE8"
+      ],
+      "file": "scripts/Programmer8.logicscript",
+      "size": 1514,
+      "sha256": "be2f021457fc5b217ed4e5d3465f650549bd1a6694fada6a321bcb25a56c74dd",
+      "version": 1,
+      "updated": "2026-12-22",
+      "preview": "previews/scripts/Programmer8.png",
+      "stats": {
+        "lines": 80
+      }
+    }
+  ],
   "texturepacks": [
     {
       "id": "Classic",

@@ -1,0 +1,11 @@
+{
+  "description": "Скрипт-программатор для карты dhtRISC8: загружает бинарный файл программатора в память через интерфейс dhtRISC8.",
+  "author": "DaHataaa",
+  "tags": [
+    "script",
+    "programmer",
+    "dhtRISC8"
+  ],
+  "version": 1,
+  "updated": "2026-12-22"
+}

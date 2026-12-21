@@ -249,6 +249,42 @@ def build_circuits(root: Path):
     return items
 
 
+def build_scripts(root: Path):
+    items = []
+    folder = root / "scripts"
+    if not folder.is_dir():
+        return items
+    for p in sorted(folder.glob("*.logicscript"), key=lambda x: x.name.lower()):
+        if not p.is_file():
+            continue
+        try:
+            data = p.read_bytes()
+            text = data.decode("utf-8")
+        except Exception as e:
+            fail(f"{p}: cannot read UTF-8: {e}")
+        if b"\x00" in data or not text.strip():
+            fail(f"{p}: script must be a non-empty text file")
+        meta = load_meta(p.with_suffix(".meta.json"), "script")
+        stem = p.stem
+        item = {
+            "id": stem,
+            "name": stem,
+            "title": meta.get("title") or stem,
+            "description": meta.get("description", ""),
+            "author": meta.get("author") or "Community",
+            "tags": meta.get("tags", []),
+            "file": "scripts/" + quote(p.name),
+            "size": p.stat().st_size,
+            "sha256": sha256_file(p),
+            "version": meta.get("version", 1),
+            "updated": meta.get("updated", ""),
+            "preview": preview_path(root, "scripts", stem),
+            "stats": {"lines": len(text.splitlines())},
+        }
+        items.append(item)
+    return items
+
+
 def build_texturepacks(root: Path):
     items = []
     folder = root / "texturepacks"
@@ -316,6 +352,7 @@ def build_index(root: Path):
         "schema": 1,
         "maps": build_maps(root),
         "circuits": build_circuits(root),
+        "scripts": build_scripts(root),
         "texturepacks": build_texturepacks(root),
     }
 
@@ -338,7 +375,7 @@ def main():
         return
     out.write_text(text, encoding="utf-8", newline="\n")
     print(f"index.json: {len(index['maps'])} maps, {len(index['circuits'])} circuits, "
-          f"{len(index['texturepacks'])} texture packs")
+          f"{len(index['scripts'])} scripts, {len(index['texturepacks'])} texture packs")
 
 
 if __name__ == "__main__":

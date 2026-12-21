@@ -1,0 +1,11 @@
+{
+  "description": "Скрипт-программатор для карты dhtSIMPLE8: записывает байты из simple8_demo.txt в память, переключая адрес и данные на слое программирования.",
+  "author": "DaHataaa",
+  "tags": [
+    "script",
+    "programmer",
+    "dhtSIMPLE8"
+  ],
+  "version": 1,
+  "updated": "2026-12-22"
+}
