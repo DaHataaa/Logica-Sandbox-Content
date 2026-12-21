@@ -122,32 +122,6 @@
   ],
   "circuits": [
     {
-      "id": "cmxppzucy1",
-      "name": "ALU_8bit_4op",
-      "title": "ALU_8bit_4op",
-      "description": "8-битное АЛУ с четырьмя операциями.",
-      "author": "DaHataaa",
-      "tags": [
-        "алу",
-        "8-бит"
-      ],
-      "file": "circuits/ALU_8bit_4op.logiccircuit",
-      "size": 39497,
-      "sha256": "3e7a65b0daad28d400575ad38e5029f06c8197d947a18026da086c7a4449a6bc",
-      "version": 1,
-      "updated": "2026-12-21",
-      "preview": "previews/circuits/ALU_8bit_4op.png",
-      "stats": {
-        "width": 91,
-        "height": 26,
-        "layers": 1,
-        "ports": 32,
-        "inputs": 21,
-        "outputs": 11,
-        "label": "ALU8b4op"
-      }
-    },
-    {
       "id": "cmxrkkpw44",
       "name": "ALU_8bit_8op",
       "title": "ALU_8bit_8op",
