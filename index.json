@@ -13,8 +13,8 @@
         "cpu"
       ],
       "file": "maps/dht8h-micro.logicmap",
-      "size": 2918125,
-      "sha256": "211c4118c26b8d9dda73133de1828de6b757637b2723313e6ddb86460a2676cf",
+      "size": 2915551,
+      "sha256": "5656bebd356a7c63e1d007b0528b947fab97801a11c187181bdae33e0f00cdd5",
       "version": 1,
       "updated": "2026-12-21",
       "preview": "previews/maps/dht8h-micro.png",
@@ -43,8 +43,8 @@
         "cpu"
       ],
       "file": "maps/dht8h-nano.logicmap",
-      "size": 2850693,
-      "sha256": "c348c86be67f15e659b6fd2c9b0a140e3b83b351d7f00f83ced993b0b926763f",
+      "size": 2848119,
+      "sha256": "1b623851e65841cf05273e967ee428bd60660d9feb4a243054f365416381f69b",
       "version": 1,
       "updated": "2026-12-21",
       "preview": "previews/maps/dht8h-nano.png",
@@ -73,8 +73,8 @@
         "минимальный"
       ],
       "file": "maps/dht8h-pico%20%28no%20RAM%29.logicmap",
-      "size": 2756997,
-      "sha256": "32300d3fd1a36e7933a3252d36422044ff2c6df29cbe1f459b6bd371e5e2728f",
+      "size": 2754423,
+      "sha256": "14a99a93c6aa523533b1bdbd7cbb3358533056f4ad4b5004f0ac1fbbd2c40b77",
       "version": 1,
       "updated": "2026-12-21",
       "preview": "previews/maps/dht8h-pico%20%28no%20RAM%29.png",
@@ -132,8 +132,8 @@
         "16-бит"
       ],
       "file": "maps/dhtRISC16.logicmap",
-      "size": 2624116,
-      "sha256": "fd6ce13105231407a89b7417381edce303023cf70152f4b9480b7d6925513d7d",
+      "size": 2621542,
+      "sha256": "b2012056ade84e8c52808e0a59698e5cd9ef2451d95eb6bcddf98b06eda03e14",
       "version": 1,
       "updated": "2026-12-21",
       "preview": "previews/maps/dhtRISC16.png",
@@ -162,8 +162,8 @@
         "8-бит"
       ],
       "file": "maps/dhtRISC8.logicmap",
-      "size": 4003990,
-      "sha256": "02136942cb78560b23cbe40023dd4ea5284e82f9a7addad3d67cd9141cb816f1",
+      "size": 4001416,
+      "sha256": "913782afb94830aece684104091212d604bb85b604edc6b2037f57853308e4e3",
       "version": 1,
       "updated": "2026-12-21",
       "preview": "previews/maps/dhtRISC8.png",
@@ -191,8 +191,8 @@
         "основы"
       ],
       "file": "maps/QUICK%20GUIDE.logicmap",
-      "size": 2626020,
-      "sha256": "aa098859d63720c5e0dfd3e1058f7bedbbc4300fda86e1e4f7f53615bbb942bd",
+      "size": 2623446,
+      "sha256": "f645a548103774b36b1761e9dda7c3d0c7efe13d1d558236e948084511486216",
       "version": 1,
       "updated": "2026-12-21",
       "preview": "previews/maps/QUICK%20GUIDE.png",
@@ -220,8 +220,8 @@
         "схемы"
       ],
       "file": "maps/SANDBOX.logicmap",
-      "size": 3897632,
-      "sha256": "15400f49b8f9f8069ba69d8c5481455d6e88e2eeeaca8db2760da44c9d37c1f7",
+      "size": 3895058,
+      "sha256": "b38ee558bd5f81a3af0515894255944bc16384fc35688eeb74568fbfaa7dd458",
       "version": 1,
       "updated": "2026-12-21",
       "preview": "previews/maps/SANDBOX.png",
@@ -249,8 +249,8 @@
         "песочница"
       ],
       "file": "maps/test.logicmap",
-      "size": 2630716,
-      "sha256": "03c1997e1242c55f94f8840aba5c230dbadc71e05196311401304e9b39d98e9e",
+      "size": 2628142,
+      "sha256": "0b36bfcd0621565c2304ccbeb8de97cb59595469ff260e2ceb20a2e2bd35faf6",
       "version": 1,
       "updated": "2026-12-21",
       "preview": "previews/maps/test.png",
@@ -616,8 +616,8 @@
         "классика"
       ],
       "dir": "texturepacks/Classic",
-      "size": 8553,
-      "sha256": "445c1490f6a2c5935abaa96d425265185645e1f4a97a933d365893c92533cb3e",
+      "size": 8538,
+      "sha256": "8e727a26d8de22d5843608711aa39196a870a7b8b50df47ee9cebd395b383caf",
       "version": 1,
       "updated": "2026-12-21",
       "preview": "previews/texturepacks/Classic.png",
@@ -666,8 +666,8 @@
         },
         {
           "path": "colors.json",
-          "size": 333,
-          "sha256": "507cc5f503d874f4c05c6a46464c56bd76cff466484040709643c91578d57528"
+          "size": 318,
+          "sha256": "1a4c40f66fb5a2a9ff4a65cf0d3226b1fafcbd99f48f1b65f313a9519a784315"
         },
         {
           "path": "getter.png",
@@ -717,25 +717,25 @@
         "зелёная"
       ],
       "dir": "texturepacks/gost",
-      "size": 8555,
-      "sha256": "e12001b144d70fe080af63c8c48574f8a1f62638f89c5707a095b52447fcab71",
-      "version": 1,
+      "size": 8541,
+      "sha256": "8a679ac78220a3cd32d152b2538749fba4f913da1b9c29a24b6e600e924fd8e7",
+      "version": 2,
       "updated": "2026-12-21",
       "preview": "previews/texturepacks/gost.png",
       "colors": {
-        "background": "#2A7A5A",
-        "grid": "#0F4F2F",
-        "signal_on": "#D3C07A",
-        "arrow": "#3CF67F",
-        "getter": "#3CF27C",
-        "bridge": "#3CD3CC",
-        "peg": "#3CAFFF",
-        "power": "#FF5F00",
-        "not": "#EB52FF",
-        "or": "#EB52FF",
-        "and": "#EB52FF",
-        "xor": "#EB52FF",
-        "text": "#3CF67F"
+        "background": "#236B50",
+        "grid": "#164A37",
+        "signal_on": "#CDBB78",
+        "arrow": "#58DB8A",
+        "getter": "#56D184",
+        "bridge": "#4FC6CE",
+        "peg": "#52A9E6",
+        "power": "#F0783C",
+        "not": "#D46BE6",
+        "or": "#D46BE6",
+        "and": "#D46BE6",
+        "xor": "#D46BE6",
+        "text": "#5CD68C"
       },
       "sprites": [
         "arrow",
@@ -767,8 +767,8 @@
         },
         {
           "path": "colors.json",
-          "size": 335,
-          "sha256": "e66b6790355151262a4895cf5be73ce1bbafa2f3a246317c57f7d80fbbd40a58"
+          "size": 321,
+          "sha256": "6e083f1055086c78d466ca48f921024dfcc962707f6affbc070b2a61cb59c7a7"
         },
         {
           "path": "getter.png",
@@ -818,8 +818,8 @@
         "светлая"
       ],
       "dir": "texturepacks/Grotesque",
-      "size": 6753,
-      "sha256": "2b10169475981254da339bf2732293d5a11e8076f5cea1796d8e5e3ad5048f1d",
+      "size": 6738,
+      "sha256": "55023557d980e0a5f213bf3eba235748b76afb1c9d03385676c2f64296ec8a40",
       "version": 1,
       "updated": "2026-12-21",
       "preview": "previews/texturepacks/Grotesque.png",
@@ -868,8 +868,8 @@
         },
         {
           "path": "colors.json",
-          "size": 331,
-          "sha256": "721d4c8531e6987bcdb748ba5bd68c3bfadf87cea895bc2d06f00bfb7d70a068"
+          "size": 316,
+          "sha256": "ec981a031f2a04bcd4e2651b68f0ff36ce9ed22baea2ffcdfa695f45d957de52"
         },
         {
           "path": "getter.png",
@@ -919,25 +919,25 @@
         "неон"
       ],
       "dir": "texturepacks/Neon",
-      "size": 8553,
-      "sha256": "9dff40f045355993eddecfa5b0693e2957090a0b73c233e16cfc00ee2c21237a",
-      "version": 1,
+      "size": 8539,
+      "sha256": "8f70bdce317b9eb6c567956ff3d6ef3016b17a147a4b4e90ac18c8362e6af402",
+      "version": 2,
       "updated": "2026-12-21",
       "preview": "previews/texturepacks/Neon.png",
       "colors": {
-        "background": "#0F0F3F",
-        "grid": "#4C4C7C",
-        "signal_on": "#1b80d0",
-        "arrow": "#E0C080",
-        "getter": "#E09250",
-        "bridge": "#6040D0",
-        "peg": "#60D040",
-        "power": "#F07040",
-        "not": "#e00190",
-        "or": "#e00090",
-        "and": "#e00090",
-        "xor": "#e00090",
-        "text": "#f0d080"
+        "background": "#12123A",
+        "grid": "#55558A",
+        "signal_on": "#2D8CD6",
+        "arrow": "#E2C88E",
+        "getter": "#E09A62",
+        "bridge": "#6A50D6",
+        "peg": "#66CC5A",
+        "power": "#EE7A55",
+        "not": "#D64AA0",
+        "or": "#D64AA0",
+        "and": "#D64AA0",
+        "xor": "#D64AA0",
+        "text": "#EDD38C"
       },
       "sprites": [
         "arrow",
@@ -969,8 +969,8 @@
         },
         {
           "path": "colors.json",
-          "size": 333,
-          "sha256": "2b58d789535b9fc2563be1aac22734c00736bf5ddd3872ba2989afc1a8ba025c"
+          "size": 319,
+          "sha256": "9d35dab163a5e0551a5e881865fb72924139f67f081f1511d92832fec3a9380d"
         },
         {
           "path": "getter.png",
