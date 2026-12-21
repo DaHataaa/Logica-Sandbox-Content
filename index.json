@@ -237,35 +237,6 @@
         "texts": 274,
         "totalBlocks": 181147
       }
-    },
-    {
-      "id": "test",
-      "name": "test",
-      "title": "test",
-      "description": "Тестовая карта для экспериментов.",
-      "author": "DaHataaa",
-      "tags": [
-        "тест",
-        "песочница"
-      ],
-      "file": "maps/test.logicmap",
-      "size": 2628142,
-      "sha256": "0b36bfcd0621565c2304ccbeb8de97cb59595469ff260e2ceb20a2e2bd35faf6",
-      "version": 1,
-      "updated": "2026-12-21",
-      "preview": "previews/maps/test.png",
-      "stats": {
-        "width": 512,
-        "height": 512,
-        "layers": 5,
-        "logicGates": 600,
-        "approxTransistors": 1360,
-        "arrows": 512,
-        "pegs": 0,
-        "powers": 0,
-        "texts": 0,
-        "totalBlocks": 1112
-      }
     }
   ],
   "circuits": [
