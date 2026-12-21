@@ -121,36 +121,6 @@
       }
     },
     {
-      "id": "dhtRISC16",
-      "name": "dhtRISC16",
-      "title": "dhtRISC16",
-      "description": "16-битный RISC-процессор.",
-      "author": "DaHataaa",
-      "tags": [
-        "процессор",
-        "risc",
-        "16-бит"
-      ],
-      "file": "maps/dhtRISC16.logicmap",
-      "size": 2621542,
-      "sha256": "b2012056ade84e8c52808e0a59698e5cd9ef2451d95eb6bcddf98b06eda03e14",
-      "version": 1,
-      "updated": "2026-12-21",
-      "preview": "previews/maps/dhtRISC16.png",
-      "stats": {
-        "width": 512,
-        "height": 512,
-        "layers": 5,
-        "logicGates": 0,
-        "approxTransistors": 0,
-        "arrows": 0,
-        "pegs": 0,
-        "powers": 0,
-        "texts": 0,
-        "totalBlocks": 0
-      }
-    },
-    {
       "id": "dhtRISC8",
       "name": "dhtRISC8",
       "title": "dhtRISC8",
