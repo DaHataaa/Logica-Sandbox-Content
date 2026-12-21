@@ -17,6 +17,7 @@
       "sha256": "211c4118c26b8d9dda73133de1828de6b757637b2723313e6ddb86460a2676cf",
       "version": 1,
       "updated": "2026-12-21",
+      "preview": "previews/maps/dht8h-micro.png",
       "stats": {
         "width": 512,
         "height": 512,
@@ -46,6 +47,7 @@
       "sha256": "c348c86be67f15e659b6fd2c9b0a140e3b83b351d7f00f83ced993b0b926763f",
       "version": 1,
       "updated": "2026-12-21",
+      "preview": "previews/maps/dht8h-nano.png",
       "stats": {
         "width": 512,
         "height": 512,
@@ -75,6 +77,7 @@
       "sha256": "32300d3fd1a36e7933a3252d36422044ff2c6df29cbe1f459b6bd371e5e2728f",
       "version": 1,
       "updated": "2026-12-21",
+      "preview": "previews/maps/dht8h-pico%20%28no%20RAM%29.png",
       "stats": {
         "width": 512,
         "height": 512,
@@ -103,6 +106,7 @@
       "sha256": "1f4530a2acc747d6455d139ba143944a61118ab48a400744673054cfaae1a0cf",
       "version": 1,
       "updated": "2026-12-21",
+      "preview": "previews/maps/dhtARM1.png",
       "stats": {
         "width": 512,
         "height": 512,
@@ -132,6 +136,7 @@
       "sha256": "fd6ce13105231407a89b7417381edce303023cf70152f4b9480b7d6925513d7d",
       "version": 1,
       "updated": "2026-12-21",
+      "preview": "previews/maps/dhtRISC16.png",
       "stats": {
         "width": 512,
         "height": 512,
@@ -161,6 +166,7 @@
       "sha256": "02136942cb78560b23cbe40023dd4ea5284e82f9a7addad3d67cd9141cb816f1",
       "version": 1,
       "updated": "2026-12-21",
+      "preview": "previews/maps/dhtRISC8.png",
       "stats": {
         "width": 512,
         "height": 512,
@@ -189,6 +195,7 @@
       "sha256": "aa098859d63720c5e0dfd3e1058f7bedbbc4300fda86e1e4f7f53615bbb942bd",
       "version": 1,
       "updated": "2026-12-21",
+      "preview": "previews/maps/QUICK%20GUIDE.png",
       "stats": {
         "width": 512,
         "height": 512,
@@ -217,6 +224,7 @@
       "sha256": "15400f49b8f9f8069ba69d8c5481455d6e88e2eeeaca8db2760da44c9d37c1f7",
       "version": 1,
       "updated": "2026-12-21",
+      "preview": "previews/maps/SANDBOX.png",
       "stats": {
         "width": 512,
         "height": 512,
@@ -245,6 +253,7 @@
       "sha256": "03c1997e1242c55f94f8840aba5c230dbadc71e05196311401304e9b39d98e9e",
       "version": 1,
       "updated": "2026-12-21",
+      "preview": "previews/maps/test.png",
       "stats": {
         "width": 512,
         "height": 512,
@@ -275,6 +284,7 @@
       "sha256": "3e7a65b0daad28d400575ad38e5029f06c8197d947a18026da086c7a4449a6bc",
       "version": 1,
       "updated": "2026-12-21",
+      "preview": "previews/circuits/ALU_8bit_4op.png",
       "stats": {
         "width": 91,
         "height": 26,
@@ -300,6 +310,7 @@
       "sha256": "407e19b231da93b6361ec6e2ff2dcb2dc3d75ed8356dca6266186f537d938dfb",
       "version": 1,
       "updated": "2026-12-21",
+      "preview": "previews/circuits/ALU_8bit_8op.png",
       "stats": {
         "width": 105,
         "height": 63,
@@ -325,6 +336,7 @@
       "sha256": "e4e1bff4dafc4f26107efc724bae7a2e429c305dc9f5179d084008430b580a67",
       "version": 1,
       "updated": "2026-12-21",
+      "preview": "previews/circuits/Barell_shifter_8.png",
       "stats": {
         "width": 35,
         "height": 32,
@@ -349,6 +361,7 @@
       "sha256": "c947bafd03ec0c31f783d11f160a1789fcc4acaf409a7270270bb4fbaac6c789",
       "version": 1,
       "updated": "2026-12-21",
+      "preview": "previews/circuits/Decoder_2_4.png",
       "stats": {
         "width": 11,
         "height": 9,
@@ -373,6 +386,7 @@
       "sha256": "63cd69a5cda5e56c14a880fc72257666beea765dda054fb8cf016798a76850d3",
       "version": 1,
       "updated": "2026-12-21",
+      "preview": "previews/circuits/Decoder_3_8.png",
       "stats": {
         "width": 17,
         "height": 11,
@@ -397,6 +411,7 @@
       "sha256": "387f63c50bcbe6be57df65db64e74a48a4c8416d502b9540caf29867ee0d6bff",
       "version": 1,
       "updated": "2026-12-21",
+      "preview": "previews/circuits/Decoder_4_16.png",
       "stats": {
         "width": 34,
         "height": 16,
@@ -421,6 +436,7 @@
       "sha256": "e9b608ce0177b2d4132eecc6a25325a396b995a93b1b5b96c2422ed5d5e84b8e",
       "version": 1,
       "updated": "2026-12-21",
+      "preview": "previews/circuits/Decoder_5_32.png",
       "stats": {
         "width": 69,
         "height": 25,
@@ -446,6 +462,7 @@
       "sha256": "3deae54e219fc99882b05d19df152a7c99bd64900272d395a8ec7278eedbd0d2",
       "version": 1,
       "updated": "2026-12-21",
+      "preview": "previews/circuits/Gate_8.png",
       "stats": {
         "width": 9,
         "height": 5,
@@ -471,6 +488,7 @@
       "sha256": "ba7718925fcfdfbb157b04f5fa8dcdb82eadb158dbccd0603f036eae589a3620",
       "version": 1,
       "updated": "2026-12-21",
+      "preview": "previews/circuits/Memory_8x256.png",
       "stats": {
         "width": 295,
         "height": 422,
@@ -496,6 +514,7 @@
       "sha256": "23aa57dfc806ff6643f943920d1cd09c108596441ba41231cd1991510ba0e8db",
       "version": 1,
       "updated": "2026-12-21",
+      "preview": "previews/circuits/Multiplier_8x8.png",
       "stats": {
         "width": 101,
         "height": 87,
@@ -521,6 +540,7 @@
       "sha256": "6dd0996aa7114799e5a09b44e9184c906b9a54af7e020743c56e5b25763d1dfe",
       "version": 1,
       "updated": "2026-12-21",
+      "preview": "previews/circuits/Register_8.png",
       "stats": {
         "width": 29,
         "height": 11,
@@ -546,6 +566,7 @@
       "sha256": "b00ff3aa60cd5a472c6f41a0de795092aae8a0ce0a68d9053d4ebd8c7034cd44",
       "version": 1,
       "updated": "2026-12-21",
+      "preview": "previews/circuits/UART_Reciever_8.png",
       "stats": {
         "width": 44,
         "height": 33,
@@ -571,6 +592,7 @@
       "sha256": "092e113f3505e599bef0fb0860f579398c37cbfd7211d243cf33c930e5af874d",
       "version": 1,
       "updated": "2026-12-21",
+      "preview": "previews/circuits/UART_Transmitter_8.png",
       "stats": {
         "width": 34,
         "height": 25,
@@ -598,6 +620,7 @@
       "sha256": "445c1490f6a2c5935abaa96d425265185645e1f4a97a933d365893c92533cb3e",
       "version": 1,
       "updated": "2026-12-21",
+      "preview": "previews/texturepacks/Classic.png",
       "colors": {
         "background": "#FFFFFF",
         "grid": "#303030",
@@ -698,6 +721,7 @@
       "sha256": "2d0430092b2dacd51a5fcd5ea39dbb4782b21e4f45e1b23d195662f02bed58b2",
       "version": 1,
       "updated": "2026-12-21",
+      "preview": "previews/texturepacks/gost.png",
       "colors": {
         "background": "#2A7A5A",
         "grid": "#0F4F2F",
@@ -803,6 +827,7 @@
       "sha256": "2b10169475981254da339bf2732293d5a11e8076f5cea1796d8e5e3ad5048f1d",
       "version": 1,
       "updated": "2026-12-21",
+      "preview": "previews/texturepacks/Grotesque.png",
       "colors": {
         "background": "#F2F2F2",
         "grid": "#555555",
@@ -903,6 +928,7 @@
       "sha256": "9dff40f045355993eddecfa5b0693e2957090a0b73c233e16cfc00ee2c21237a",
       "version": 1,
       "updated": "2026-12-21",
+      "preview": "previews/texturepacks/Neon.png",
       "colors": {
         "background": "#0F0F3F",
         "grid": "#4C4C7C",

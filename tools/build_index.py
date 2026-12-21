@@ -53,6 +53,16 @@ def load_meta(path: Path, kind: str):
     return {k: meta[k] for k in ["title", "description", "author", "tags", "version", "updated"] if k in meta}
 
 
+def preview_path(root: Path, kind_dir: str, stem: str) -> str:
+    p = root / "previews" / kind_dir / (stem + ".png")
+    if not p.exists():
+        return ""
+    data = p.read_bytes()
+    if len(data) < 100 or not data.startswith(b"\x89PNG\r\n\x1a\n"):
+        fail(f"{p}: preview must be a valid PNG")
+    return "previews/" + kind_dir + "/" + quote(p.name)
+
+
 def sanitize_filename(name: str) -> str:
     s = (name or "").strip()
     s = re.sub(r'[<>:"/\\|?*]', "_", s)
@@ -167,6 +177,7 @@ def build_maps(root: Path):
             "sha256": sha256_file(p),
             "version": meta.get("version", 1),
             "updated": meta.get("updated", ""),
+            "preview": preview_path(root, "maps", stem),
             "stats": stats,
         }
         items.append(item)
@@ -223,6 +234,7 @@ def build_circuits(root: Path):
             "sha256": sha256_file(p),
             "version": meta.get("version", 1),
             "updated": meta.get("updated", ""),
+            "preview": preview_path(root, "circuits", p.stem),
             "stats": {
                 "width": width,
                 "height": height,
@@ -290,6 +302,7 @@ def build_texturepacks(root: Path):
             "sha256": pack_sha,
             "version": meta.get("version", 1),
             "updated": meta.get("updated", ""),
+            "preview": preview_path(root, "texturepacks", d.name),
             "colors": {k: colors[k] for k in REQUIRED_COLORS},
             "sprites": list(SPRITES),
             "files": files,

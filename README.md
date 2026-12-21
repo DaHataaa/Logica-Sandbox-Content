@@ -16,6 +16,10 @@ circuits/
 texturepacks/
   <Название>/                  colors.json + 10 спрайтов .png
   <Название>.meta.json         описание (необязательно)
+previews/
+  maps/<Название>.png          превью карты (640x260)
+  circuits/<Название>.png      превью схемы (640x260)
+  texturepacks/<Название>.png  спрайты и цвета пака (640x260)
 index.json                     генерируется автоматически
 tools/build_index.py           сборка и проверка каталога
 ```
