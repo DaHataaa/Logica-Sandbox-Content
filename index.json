@@ -92,35 +92,6 @@
       }
     },
     {
-      "id": "dhtARM1",
-      "name": "dhtARM1",
-      "title": "dhtARM1",
-      "description": "Процессор с ARM-подобной архитектурой.",
-      "author": "DaHataaa",
-      "tags": [
-        "процессор",
-        "arm"
-      ],
-      "file": "maps/dhtARM1.logicmap",
-      "size": 3923763,
-      "sha256": "1f4530a2acc747d6455d139ba143944a61118ab48a400744673054cfaae1a0cf",
-      "version": 1,
-      "updated": "2026-12-21",
-      "preview": "previews/maps/dhtARM1.png",
-      "stats": {
-        "width": 512,
-        "height": 512,
-        "layers": 5,
-        "logicGates": 18585,
-        "approxTransistors": 105618,
-        "arrows": 169198,
-        "pegs": 1076,
-        "powers": 0,
-        "texts": 0,
-        "totalBlocks": 188859
-      }
-    },
-    {
       "id": "dhtRISC8",
       "name": "dhtRISC8",
       "title": "dhtRISC8",
