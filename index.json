@@ -62,36 +62,6 @@
       }
     },
     {
-      "id": "dht8h-pico (no RAM)",
-      "name": "dht8h-pico (no RAM)",
-      "title": "dht8h-pico (no RAM)",
-      "description": "Минималистичный 8-битный процессор без ОЗУ.",
-      "author": "DaHataaa",
-      "tags": [
-        "процессор",
-        "8-бит",
-        "минимальный"
-      ],
-      "file": "maps/dht8h-pico%20%28no%20RAM%29.logicmap",
-      "size": 2754423,
-      "sha256": "14a99a93c6aa523533b1bdbd7cbb3358533056f4ad4b5004f0ac1fbbd2c40b77",
-      "version": 1,
-      "updated": "2026-12-21",
-      "preview": "previews/maps/dht8h-pico%20%28no%20RAM%29.png",
-      "stats": {
-        "width": 512,
-        "height": 512,
-        "layers": 5,
-        "logicGates": 924,
-        "approxTransistors": 5036,
-        "arrows": 14578,
-        "pegs": 2149,
-        "powers": 132,
-        "texts": 120,
-        "totalBlocks": 17903
-      }
-    },
-    {
       "id": "dhtRISC8",
       "name": "dhtRISC8",
       "title": "dhtRISC8",
