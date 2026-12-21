@@ -717,8 +717,8 @@
         "зелёная"
       ],
       "dir": "texturepacks/gost",
-      "size": 8780,
-      "sha256": "2d0430092b2dacd51a5fcd5ea39dbb4782b21e4f45e1b23d195662f02bed58b2",
+      "size": 8555,
+      "sha256": "e12001b144d70fe080af63c8c48574f8a1f62638f89c5707a095b52447fcab71",
       "version": 1,
       "updated": "2026-12-21",
       "preview": "previews/texturepacks/gost.png",
@@ -789,11 +789,6 @@
           "path": "peg.png",
           "size": 822,
           "sha256": "1efa31cb747b3178d705e8e33f00e143dd41a75d6341ea9624860cc5eb516e7c"
-        },
-        {
-          "path": "powalt.png",
-          "size": 225,
-          "sha256": "09b0d2df8e95e92ff7452d3b931668b5e40570b0ce7d86976e607020adf94ed0"
         },
         {
           "path": "power.png",
