@@ -45,7 +45,7 @@ tools/build_index.py           сборка и проверка каталога
 python tools/build_index.py
 ```
 
-4. Закоммитьте изменения и откройте Pull Request. GitHub Actions проверит файлы и `index.json`; после merges в `main` индекс обновится автоматически.
+4. Закоммитьте изменения вместе с обновлённым `index.json` и откройте Pull Request.
 
 ## Проверки
 
