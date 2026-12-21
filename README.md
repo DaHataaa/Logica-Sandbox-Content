@@ -53,7 +53,7 @@ python tools/build_index.py
 
 ## Публикация из приложения
 
-Администратор может отправлять контент прямо из Logica-Sandbox: раздел PUBLISH → ADMIN ACCESS в сайдбаре хаба, затем PUBLISH TO REPOSITORY / PUBLISH UPDATE у локальной карты, схемы или текстурпака. Понадобится fine-grained GitHub token с доступом только к этому репозиторию и правом Contents: Read and write. Приложение само добавит файлы, \<Имя>.meta.json\, превью 640x260 в \previews/\ и обновит \index.json\ одним коммитом.
+Администратор может отправлять контент прямо из Logica-Sandbox: раздел PUBLISH → ADMIN ACCESS в сайдбаре хаба, затем PUBLISH TO REPOSITORY / PUBLISH UPDATE у локальной карты, схемы или текстурпака. Понадобится fine-grained GitHub token с доступом только к этому репозиторию и правом Contents: Read and write. Приложение само добавит файлы, `<Имя>.meta.json`, превью 640x260 в `previews/` и обновит `index.json` одним коммитом.
 
 ## Проверки
 
