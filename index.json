@@ -1,0 +1,992 @@
+{
+  "schema": 1,
+  "maps": [
+    {
+      "id": "dht8h-micro",
+      "name": "dht8h-micro",
+      "title": "dht8h-micro",
+      "description": "8-битный процессор dht8h-micro — полноценный CPU из логических блоков.",
+      "author": "DaHataaa",
+      "tags": [
+        "процессор",
+        "8-бит",
+        "cpu"
+      ],
+      "file": "maps/dht8h-micro.logicmap",
+      "size": 2918125,
+      "sha256": "211c4118c26b8d9dda73133de1828de6b757637b2723313e6ddb86460a2676cf",
+      "version": 1,
+      "updated": "2026-12-21",
+      "stats": {
+        "width": 512,
+        "height": 512,
+        "layers": 5,
+        "logicGates": 2556,
+        "approxTransistors": 13168,
+        "arrows": 31946,
+        "pegs": 5149,
+        "powers": 164,
+        "texts": 247,
+        "totalBlocks": 40062
+      }
+    },
+    {
+      "id": "dht8h-nano",
+      "name": "dht8h-nano",
+      "title": "dht8h-nano",
+      "description": "Компактный 8-битный процессор dht8h-nano.",
+      "author": "DaHataaa",
+      "tags": [
+        "процессор",
+        "8-бит",
+        "cpu"
+      ],
+      "file": "maps/dht8h-nano.logicmap",
+      "size": 2850693,
+      "sha256": "c348c86be67f15e659b6fd2c9b0a140e3b83b351d7f00f83ced993b0b926763f",
+      "version": 1,
+      "updated": "2026-12-21",
+      "stats": {
+        "width": 512,
+        "height": 512,
+        "layers": 5,
+        "logicGates": 1998,
+        "approxTransistors": 9812,
+        "arrows": 24906,
+        "pegs": 3532,
+        "powers": 166,
+        "texts": 154,
+        "totalBlocks": 30756
+      }
+    },
+    {
+      "id": "dht8h-pico (no RAM)",
+      "name": "dht8h-pico (no RAM)",
+      "title": "dht8h-pico (no RAM)",
+      "description": "Минималистичный 8-битный процессор без ОЗУ.",
+      "author": "DaHataaa",
+      "tags": [
+        "процессор",
+        "8-бит",
+        "минимальный"
+      ],
+      "file": "maps/dht8h-pico%20%28no%20RAM%29.logicmap",
+      "size": 2756997,
+      "sha256": "32300d3fd1a36e7933a3252d36422044ff2c6df29cbe1f459b6bd371e5e2728f",
+      "version": 1,
+      "updated": "2026-12-21",
+      "stats": {
+        "width": 512,
+        "height": 512,
+        "layers": 5,
+        "logicGates": 924,
+        "approxTransistors": 5036,
+        "arrows": 14578,
+        "pegs": 2149,
+        "powers": 132,
+        "texts": 120,
+        "totalBlocks": 17903
+      }
+    },
+    {
+      "id": "dhtARM1",
+      "name": "dhtARM1",
+      "title": "dhtARM1",
+      "description": "Процессор с ARM-подобной архитектурой.",
+      "author": "DaHataaa",
+      "tags": [
+        "процессор",
+        "arm"
+      ],
+      "file": "maps/dhtARM1.logicmap",
+      "size": 3923763,
+      "sha256": "1f4530a2acc747d6455d139ba143944a61118ab48a400744673054cfaae1a0cf",
+      "version": 1,
+      "updated": "2026-12-21",
+      "stats": {
+        "width": 512,
+        "height": 512,
+        "layers": 5,
+        "logicGates": 18585,
+        "approxTransistors": 105618,
+        "arrows": 169198,
+        "pegs": 1076,
+        "powers": 0,
+        "texts": 0,
+        "totalBlocks": 188859
+      }
+    },
+    {
+      "id": "dhtRISC16",
+      "name": "dhtRISC16",
+      "title": "dhtRISC16",
+      "description": "16-битный RISC-процессор.",
+      "author": "DaHataaa",
+      "tags": [
+        "процессор",
+        "risc",
+        "16-бит"
+      ],
+      "file": "maps/dhtRISC16.logicmap",
+      "size": 2624116,
+      "sha256": "fd6ce13105231407a89b7417381edce303023cf70152f4b9480b7d6925513d7d",
+      "version": 1,
+      "updated": "2026-12-21",
+      "stats": {
+        "width": 512,
+        "height": 512,
+        "layers": 5,
+        "logicGates": 0,
+        "approxTransistors": 0,
+        "arrows": 0,
+        "pegs": 0,
+        "powers": 0,
+        "texts": 0,
+        "totalBlocks": 0
+      }
+    },
+    {
+      "id": "dhtRISC8",
+      "name": "dhtRISC8",
+      "title": "dhtRISC8",
+      "description": "8-битный RISC-процессор.",
+      "author": "DaHataaa",
+      "tags": [
+        "процессор",
+        "risc",
+        "8-бит"
+      ],
+      "file": "maps/dhtRISC8.logicmap",
+      "size": 4003990,
+      "sha256": "02136942cb78560b23cbe40023dd4ea5284e82f9a7addad3d67cd9141cb816f1",
+      "version": 1,
+      "updated": "2026-12-21",
+      "stats": {
+        "width": 512,
+        "height": 512,
+        "layers": 5,
+        "logicGates": 16454,
+        "approxTransistors": 69204,
+        "arrows": 152258,
+        "pegs": 14462,
+        "powers": 4,
+        "texts": 548,
+        "totalBlocks": 183726
+      }
+    },
+    {
+      "id": "QUICK GUIDE",
+      "name": "QUICK GUIDE",
+      "title": "QUICK GUIDE",
+      "description": "Короткий интерактивный гайд по основам Logica-Sandbox: блоки, сигналы, первые схемы.",
+      "author": "DaHataaa",
+      "tags": [
+        "гайд",
+        "основы"
+      ],
+      "file": "maps/QUICK%20GUIDE.logicmap",
+      "size": 2626020,
+      "sha256": "aa098859d63720c5e0dfd3e1058f7bedbbc4300fda86e1e4f7f53615bbb942bd",
+      "version": 1,
+      "updated": "2026-12-21",
+      "stats": {
+        "width": 512,
+        "height": 512,
+        "layers": 5,
+        "logicGates": 13,
+        "approxTransistors": 80,
+        "arrows": 112,
+        "pegs": 10,
+        "powers": 15,
+        "texts": 26,
+        "totalBlocks": 176
+      }
+    },
+    {
+      "id": "SANDBOX",
+      "name": "SANDBOX",
+      "title": "SANDBOX",
+      "description": "Большая песочница со множеством собранных схем.",
+      "author": "DaHataaa",
+      "tags": [
+        "песочница",
+        "схемы"
+      ],
+      "file": "maps/SANDBOX.logicmap",
+      "size": 3897632,
+      "sha256": "15400f49b8f9f8069ba69d8c5481455d6e88e2eeeaca8db2760da44c9d37c1f7",
+      "version": 1,
+      "updated": "2026-12-21",
+      "stats": {
+        "width": 512,
+        "height": 512,
+        "layers": 5,
+        "logicGates": 32910,
+        "approxTransistors": 128848,
+        "arrows": 121651,
+        "pegs": 26306,
+        "powers": 6,
+        "texts": 274,
+        "totalBlocks": 181147
+      }
+    },
+    {
+      "id": "test",
+      "name": "test",
+      "title": "test",
+      "description": "Тестовая карта для экспериментов.",
+      "author": "DaHataaa",
+      "tags": [
+        "тест",
+        "песочница"
+      ],
+      "file": "maps/test.logicmap",
+      "size": 2630716,
+      "sha256": "03c1997e1242c55f94f8840aba5c230dbadc71e05196311401304e9b39d98e9e",
+      "version": 1,
+      "updated": "2026-12-21",
+      "stats": {
+        "width": 512,
+        "height": 512,
+        "layers": 5,
+        "logicGates": 600,
+        "approxTransistors": 1360,
+        "arrows": 512,
+        "pegs": 0,
+        "powers": 0,
+        "texts": 0,
+        "totalBlocks": 1112
+      }
+    }
+  ],
+  "circuits": [
+    {
+      "id": "cmxppzucy1",
+      "name": "ALU_8bit_4op",
+      "title": "ALU_8bit_4op",
+      "description": "8-битное АЛУ с четырьмя операциями.",
+      "author": "DaHataaa",
+      "tags": [
+        "алу",
+        "8-бит"
+      ],
+      "file": "circuits/ALU_8bit_4op.logiccircuit",
+      "size": 39497,
+      "sha256": "3e7a65b0daad28d400575ad38e5029f06c8197d947a18026da086c7a4449a6bc",
+      "version": 1,
+      "updated": "2026-12-21",
+      "stats": {
+        "width": 91,
+        "height": 26,
+        "layers": 1,
+        "ports": 32,
+        "inputs": 21,
+        "outputs": 11,
+        "label": "ALU8b4op"
+      }
+    },
+    {
+      "id": "cmxrkkpw44",
+      "name": "ALU_8bit_8op",
+      "title": "ALU_8bit_8op",
+      "description": "8-битное АЛУ с восемью операциями.",
+      "author": "DaHataaa",
+      "tags": [
+        "алу",
+        "8-бит"
+      ],
+      "file": "circuits/ALU_8bit_8op.logiccircuit",
+      "size": 97079,
+      "sha256": "407e19b231da93b6361ec6e2ff2dcb2dc3d75ed8356dca6266186f537d938dfb",
+      "version": 1,
+      "updated": "2026-12-21",
+      "stats": {
+        "width": 105,
+        "height": 63,
+        "layers": 1,
+        "ports": 31,
+        "inputs": 20,
+        "outputs": 11,
+        "label": "ALU8b8op"
+      }
+    },
+    {
+      "id": "cmxrhgkk62",
+      "name": "Barell_shifter_8",
+      "title": "Barell_shifter_8",
+      "description": "8-битный сдвиговый регистр (LSL/LSR) с управлением DIR.",
+      "author": "DaHataaa",
+      "tags": [
+        "сдвиг",
+        "8-бит"
+      ],
+      "file": "circuits/Barell_shifter_8.logiccircuit",
+      "size": 20793,
+      "sha256": "e4e1bff4dafc4f26107efc724bae7a2e429c305dc9f5179d084008430b580a67",
+      "version": 1,
+      "updated": "2026-12-21",
+      "stats": {
+        "width": 35,
+        "height": 32,
+        "layers": 1,
+        "ports": 20,
+        "inputs": 12,
+        "outputs": 8,
+        "label": "BSHL8"
+      }
+    },
+    {
+      "id": "cmxpqia2h3",
+      "name": "Decoder_2_4",
+      "title": "Decoder_2_4",
+      "description": "Дешифратор 2→4.",
+      "author": "DaHataaa",
+      "tags": [
+        "дешифратор"
+      ],
+      "file": "circuits/Decoder_2_4.logiccircuit",
+      "size": 2803,
+      "sha256": "c947bafd03ec0c31f783d11f160a1789fcc4acaf409a7270270bb4fbaac6c789",
+      "version": 1,
+      "updated": "2026-12-21",
+      "stats": {
+        "width": 11,
+        "height": 9,
+        "layers": 1,
+        "ports": 8,
+        "inputs": 4,
+        "outputs": 4,
+        "label": "DEC2_4"
+      }
+    },
+    {
+      "id": "cmxpskpnv2",
+      "name": "Decoder_3_8",
+      "title": "Decoder_3_8",
+      "description": "Дешифратор 3→8.",
+      "author": "DaHataaa",
+      "tags": [
+        "дешифратор"
+      ],
+      "file": "circuits/Decoder_3_8.logiccircuit",
+      "size": 4874,
+      "sha256": "63cd69a5cda5e56c14a880fc72257666beea765dda054fb8cf016798a76850d3",
+      "version": 1,
+      "updated": "2026-12-21",
+      "stats": {
+        "width": 17,
+        "height": 11,
+        "layers": 1,
+        "ports": 12,
+        "inputs": 4,
+        "outputs": 8,
+        "label": "DEC3_8"
+      }
+    },
+    {
+      "id": "cmxpsn0dv3",
+      "name": "Decoder_4_16",
+      "title": "Decoder_4_16",
+      "description": "Дешифратор 4→16.",
+      "author": "DaHataaa",
+      "tags": [
+        "дешифратор"
+      ],
+      "file": "circuits/Decoder_4_16.logiccircuit",
+      "size": 11576,
+      "sha256": "387f63c50bcbe6be57df65db64e74a48a4c8416d502b9540caf29867ee0d6bff",
+      "version": 1,
+      "updated": "2026-12-21",
+      "stats": {
+        "width": 34,
+        "height": 16,
+        "layers": 1,
+        "ports": 21,
+        "inputs": 5,
+        "outputs": 16,
+        "label": "DEC4_16"
+      }
+    },
+    {
+      "id": "cmxrfyuo51",
+      "name": "Decoder_5_32",
+      "title": "Decoder_5_32",
+      "description": "Дешифратор 5→32.",
+      "author": "DaHataaa",
+      "tags": [
+        "дешифратор"
+      ],
+      "file": "circuits/Decoder_5_32.logiccircuit",
+      "size": 31302,
+      "sha256": "e9b608ce0177b2d4132eecc6a25325a396b995a93b1b5b96c2422ed5d5e84b8e",
+      "version": 1,
+      "updated": "2026-12-21",
+      "stats": {
+        "width": 69,
+        "height": 25,
+        "layers": 1,
+        "ports": 38,
+        "inputs": 6,
+        "outputs": 32,
+        "label": "DEC5_32"
+      }
+    },
+    {
+      "id": "cmxpss5p84",
+      "name": "Gate_8",
+      "title": "Gate_8",
+      "description": "Набор из 8 логических элементов.",
+      "author": "DaHataaa",
+      "tags": [
+        "логика",
+        "8-бит"
+      ],
+      "file": "circuits/Gate_8.logiccircuit",
+      "size": 3170,
+      "sha256": "3deae54e219fc99882b05d19df152a7c99bd64900272d395a8ec7278eedbd0d2",
+      "version": 1,
+      "updated": "2026-12-21",
+      "stats": {
+        "width": 9,
+        "height": 5,
+        "layers": 1,
+        "ports": 17,
+        "inputs": 9,
+        "outputs": 8,
+        "label": "GATE8"
+      }
+    },
+    {
+      "id": "cmxpveehg8",
+      "name": "Memory_8x256",
+      "title": "Memory_8x256",
+      "description": "Блок памяти 8×256 (256 байт).",
+      "author": "DaHataaa",
+      "tags": [
+        "память",
+        "8-бит"
+      ],
+      "file": "circuits/Memory_8x256.logiccircuit",
+      "size": 5422081,
+      "sha256": "ba7718925fcfdfbb157b04f5fa8dcdb82eadb158dbccd0603f036eae589a3620",
+      "version": 1,
+      "updated": "2026-12-21",
+      "stats": {
+        "width": 295,
+        "height": 422,
+        "layers": 3,
+        "ports": 56,
+        "inputs": 29,
+        "outputs": 27,
+        "label": "MEM8x256"
+      }
+    },
+    {
+      "id": "cmxpqy60c5",
+      "name": "Multiplier_8x8",
+      "title": "Multiplier_8x8",
+      "description": "8×8-битный умножитель.",
+      "author": "DaHataaa",
+      "tags": [
+        "умножитель",
+        "8-бит"
+      ],
+      "file": "circuits/Multiplier_8x8.logiccircuit",
+      "size": 127155,
+      "sha256": "23aa57dfc806ff6643f943920d1cd09c108596441ba41231cd1991510ba0e8db",
+      "version": 1,
+      "updated": "2026-12-21",
+      "stats": {
+        "width": 101,
+        "height": 87,
+        "layers": 1,
+        "ports": 32,
+        "inputs": 16,
+        "outputs": 16,
+        "label": "MUL8x8"
+      }
+    },
+    {
+      "id": "cmxprh6i36",
+      "name": "Register_8",
+      "title": "Register_8",
+      "description": "8-битный регистр.",
+      "author": "DaHataaa",
+      "tags": [
+        "регистр",
+        "8-бит"
+      ],
+      "file": "circuits/Register_8.logiccircuit",
+      "size": 7947,
+      "sha256": "6dd0996aa7114799e5a09b44e9184c906b9a54af7e020743c56e5b25763d1dfe",
+      "version": 1,
+      "updated": "2026-12-21",
+      "stats": {
+        "width": 29,
+        "height": 11,
+        "layers": 1,
+        "ports": 20,
+        "inputs": 12,
+        "outputs": 8,
+        "label": "REG8"
+      }
+    },
+    {
+      "id": "cmxpsysh75",
+      "name": "UART_Reciever_8",
+      "title": "UART_Reciever_8",
+      "description": "8-битный UART-приёмник.",
+      "author": "DaHataaa",
+      "tags": [
+        "uart",
+        "8-бит"
+      ],
+      "file": "circuits/UART_Reciever_8.logiccircuit",
+      "size": 22014,
+      "sha256": "b00ff3aa60cd5a472c6f41a0de795092aae8a0ce0a68d9053d4ebd8c7034cd44",
+      "version": 1,
+      "updated": "2026-12-21",
+      "stats": {
+        "width": 44,
+        "height": 33,
+        "layers": 1,
+        "ports": 11,
+        "inputs": 3,
+        "outputs": 8,
+        "label": "UART_RX8"
+      }
+    },
+    {
+      "id": "cmxpt6u126",
+      "name": "UART_Transmitter_8",
+      "title": "UART_Transmitter_8",
+      "description": "8-битный UART-передатчик.",
+      "author": "DaHataaa",
+      "tags": [
+        "uart",
+        "8-бит"
+      ],
+      "file": "circuits/UART_Transmitter_8.logiccircuit",
+      "size": 26013,
+      "sha256": "092e113f3505e599bef0fb0860f579398c37cbfd7211d243cf33c930e5af874d",
+      "version": 1,
+      "updated": "2026-12-21",
+      "stats": {
+        "width": 34,
+        "height": 25,
+        "layers": 2,
+        "ports": 10,
+        "inputs": 9,
+        "outputs": 1,
+        "label": "UART_TX8"
+      }
+    }
+  ],
+  "texturepacks": [
+    {
+      "id": "Classic",
+      "name": "Classic",
+      "title": "Classic",
+      "description": "Классическая светлая тема — оригинальный вид Logica-Sandbox.",
+      "author": "Danila Khatuncev",
+      "tags": [
+        "светлая",
+        "классика"
+      ],
+      "dir": "texturepacks/Classic",
+      "size": 8553,
+      "sha256": "445c1490f6a2c5935abaa96d425265185645e1f4a97a933d365893c92533cb3e",
+      "version": 1,
+      "updated": "2026-12-21",
+      "colors": {
+        "background": "#FFFFFF",
+        "grid": "#303030",
+        "signal_on": "#FFAA55",
+        "arrow": "#000000",
+        "getter": "#000000",
+        "bridge": "#5522FF",
+        "peg": "#55CC22",
+        "power": "#FF2200",
+        "not": "#BB22FF",
+        "or": "#BB22FF",
+        "and": "#BB22FF",
+        "xor": "#BB22FF",
+        "text": "#000000"
+      },
+      "sprites": [
+        "arrow",
+        "getter",
+        "bridge",
+        "peg",
+        "power",
+        "not",
+        "or",
+        "and",
+        "xor",
+        "text"
+      ],
+      "files": [
+        {
+          "path": "and.png",
+          "size": 822,
+          "sha256": "acc9f773319ea6a0f4abf2758e0641752d08347e59d7b3dfa383ad7b7b2051ae"
+        },
+        {
+          "path": "arrow.png",
+          "size": 822,
+          "sha256": "9ad83fd6b70f4d9dfb6152a9ab35435cd1f20ef80bf6f5e48f57653fb2ec2810"
+        },
+        {
+          "path": "bridge.png",
+          "size": 822,
+          "sha256": "9ad83fd6b70f4d9dfb6152a9ab35435cd1f20ef80bf6f5e48f57653fb2ec2810"
+        },
+        {
+          "path": "colors.json",
+          "size": 333,
+          "sha256": "507cc5f503d874f4c05c6a46464c56bd76cff466484040709643c91578d57528"
+        },
+        {
+          "path": "getter.png",
+          "size": 822,
+          "sha256": "7ad5eb4792eedff3a7f11f3af387c4daf1c7a6aaf8fa0c0e73f8d6f184d46a4f"
+        },
+        {
+          "path": "not.png",
+          "size": 822,
+          "sha256": "e7cd16d0abed37ce9c70175cdeaa89133df83938fecf2a5bfe87375546d0b71f"
+        },
+        {
+          "path": "or.png",
+          "size": 822,
+          "sha256": "20cc682dd9c5da5e29b9c605738dfc242fa83cedd901e153142b7b66761ece32"
+        },
+        {
+          "path": "peg.png",
+          "size": 822,
+          "sha256": "a0a0d9a0c26636469e4aee2eb2b860c8dd1003357d55a915e38f5625e87e9b3d"
+        },
+        {
+          "path": "power.png",
+          "size": 822,
+          "sha256": "9c60eb1d87fb3364399766f49a6e1a14bfcb02596c8f42ceba1fd5421daeb16d"
+        },
+        {
+          "path": "text.png",
+          "size": 822,
+          "sha256": "e1bca123666215c7bdd8c8421744a241e16417b644db2b7897854b635b4dc24c"
+        },
+        {
+          "path": "xor.png",
+          "size": 822,
+          "sha256": "e16bc88547599af05cde03aaf73c03be0799046efdd34da5ea71e89d31ed3dff"
+        }
+      ]
+    },
+    {
+      "id": "gost",
+      "name": "gost",
+      "title": "gost",
+      "description": "Зелёная тема в духе советского ГОСТ.",
+      "author": "Vitaly Vyunychenko",
+      "tags": [
+        "гост",
+        "зелёная"
+      ],
+      "dir": "texturepacks/gost",
+      "size": 8780,
+      "sha256": "2d0430092b2dacd51a5fcd5ea39dbb4782b21e4f45e1b23d195662f02bed58b2",
+      "version": 1,
+      "updated": "2026-12-21",
+      "colors": {
+        "background": "#2A7A5A",
+        "grid": "#0F4F2F",
+        "signal_on": "#D3C07A",
+        "arrow": "#3CF67F",
+        "getter": "#3CF27C",
+        "bridge": "#3CD3CC",
+        "peg": "#3CAFFF",
+        "power": "#FF5F00",
+        "not": "#EB52FF",
+        "or": "#EB52FF",
+        "and": "#EB52FF",
+        "xor": "#EB52FF",
+        "text": "#3CF67F"
+      },
+      "sprites": [
+        "arrow",
+        "getter",
+        "bridge",
+        "peg",
+        "power",
+        "not",
+        "or",
+        "and",
+        "xor",
+        "text"
+      ],
+      "files": [
+        {
+          "path": "and.png",
+          "size": 822,
+          "sha256": "aa71f6b8149ba24348ccf17263e87be2cd1f5eb686d652c5c75bc4d5d57cc8f6"
+        },
+        {
+          "path": "arrow.png",
+          "size": 822,
+          "sha256": "6210b71dca98b7c88664c8539048f8b029054fc1084f8783c7c01470f2a9800a"
+        },
+        {
+          "path": "bridge.png",
+          "size": 822,
+          "sha256": "548e2dd698d771ace728875335aeffa582ecbd8bb3d79db1c17ddec5515641a9"
+        },
+        {
+          "path": "colors.json",
+          "size": 335,
+          "sha256": "e66b6790355151262a4895cf5be73ce1bbafa2f3a246317c57f7d80fbbd40a58"
+        },
+        {
+          "path": "getter.png",
+          "size": 822,
+          "sha256": "699c3ec3edba1153add562f9d914a54d42d4ebe5193064b9992bd7dfd400dba4"
+        },
+        {
+          "path": "not.png",
+          "size": 822,
+          "sha256": "b6cacf1685ae3f51ff21c8b6ff22984263a54cd3488eb824b9a9534d16595f6f"
+        },
+        {
+          "path": "or.png",
+          "size": 822,
+          "sha256": "ba94419debe7dbe98447ec9bfec5f6e6c32577a0c1ee16578484d40953af9ccd"
+        },
+        {
+          "path": "peg.png",
+          "size": 822,
+          "sha256": "1efa31cb747b3178d705e8e33f00e143dd41a75d6341ea9624860cc5eb516e7c"
+        },
+        {
+          "path": "powalt.png",
+          "size": 225,
+          "sha256": "09b0d2df8e95e92ff7452d3b931668b5e40570b0ce7d86976e607020adf94ed0"
+        },
+        {
+          "path": "power.png",
+          "size": 822,
+          "sha256": "91f924ad26c679683952120509f2b8b0adbd49816116a6f71957cec3b846eff4"
+        },
+        {
+          "path": "text.png",
+          "size": 822,
+          "sha256": "0db714b6a131fdee428e000bc428fe0b8557da56fca595d9755444bc4619b473"
+        },
+        {
+          "path": "xor.png",
+          "size": 822,
+          "sha256": "73845f308a56f28e05f233143bf048f5ddb8a695590070cdaf10d03ba78fa343"
+        }
+      ]
+    },
+    {
+      "id": "Grotesque",
+      "name": "Grotesque",
+      "title": "Grotesque",
+      "description": "Сдержанная тема с приглушёнными цветами.",
+      "author": "Matvey Loivsky",
+      "tags": [
+        "минимализм",
+        "светлая"
+      ],
+      "dir": "texturepacks/Grotesque",
+      "size": 6753,
+      "sha256": "2b10169475981254da339bf2732293d5a11e8076f5cea1796d8e5e3ad5048f1d",
+      "version": 1,
+      "updated": "2026-12-21",
+      "colors": {
+        "background": "#F2F2F2",
+        "grid": "#555555",
+        "signal_on": "#ffb6ab",
+        "arrow": "#373b35",
+        "getter": "#373b35",
+        "bridge": "#4F5B9A",
+        "peg": "#222e6d",
+        "power": "#D64433",
+        "not": "#659a4f",
+        "or": "#4d8237",
+        "and": "#356a1f",
+        "xor": "#1d5207",
+        "text": "#373b35"
+      },
+      "sprites": [
+        "arrow",
+        "getter",
+        "bridge",
+        "peg",
+        "power",
+        "not",
+        "or",
+        "and",
+        "xor",
+        "text"
+      ],
+      "files": [
+        {
+          "path": "and.png",
+          "size": 630,
+          "sha256": "75d1ee635908be858822b7088ae7e057e869d3d68686ec3369bda702f321ede9"
+        },
+        {
+          "path": "arrow.png",
+          "size": 586,
+          "sha256": "4b472d50f3723e3ab9f1a981eb7a8bf10ffe62fce1225602c69468baeed24b8a"
+        },
+        {
+          "path": "bridge.png",
+          "size": 634,
+          "sha256": "ce3ebdef677ab5947d53c35edf3b53c4f19ed0222aff04dd035bc2abaa3b5f78"
+        },
+        {
+          "path": "colors.json",
+          "size": 331,
+          "sha256": "721d4c8531e6987bcdb748ba5bd68c3bfadf87cea895bc2d06f00bfb7d70a068"
+        },
+        {
+          "path": "getter.png",
+          "size": 614,
+          "sha256": "6e9312d18dc7071362d20f7a1797843e048eb7e59badedce35c997a8b83e2260"
+        },
+        {
+          "path": "not.png",
+          "size": 624,
+          "sha256": "f2759551abde2fbb019f62d1e5e8f7abb27c578157cd60c199f1452e216f41b3"
+        },
+        {
+          "path": "or.png",
+          "size": 631,
+          "sha256": "254b0a09de0057630a1147333768390031a88e800d3afde8cd3e4d216a0d3ff0"
+        },
+        {
+          "path": "peg.png",
+          "size": 606,
+          "sha256": "382bd96feb03e2e17c4e342dfe14101e1f103a21fdd7101e24ba4a086e29bf43"
+        },
+        {
+          "path": "power.png",
+          "size": 650,
+          "sha256": "87fa33e93fbefa47e58348165d1aa904dc7d920a22731ef3c9251c71996d58a0"
+        },
+        {
+          "path": "text.png",
+          "size": 822,
+          "sha256": "9113d5ff296c3d021a28b10b99b2f8f3a8a5f0b38da90dd52e4b747d5ad9e0b9"
+        },
+        {
+          "path": "xor.png",
+          "size": 625,
+          "sha256": "f876d29b8a0751b722c319eee97085c411cc9d1acb3039f769da22ee0d1700b9"
+        }
+      ]
+    },
+    {
+      "id": "Neon",
+      "name": "Neon",
+      "title": "Neon",
+      "description": "Тёмная неоновая тема для работы в темноте.",
+      "author": "Danila Khatuncev",
+      "tags": [
+        "тёмная",
+        "неон"
+      ],
+      "dir": "texturepacks/Neon",
+      "size": 8553,
+      "sha256": "9dff40f045355993eddecfa5b0693e2957090a0b73c233e16cfc00ee2c21237a",
+      "version": 1,
+      "updated": "2026-12-21",
+      "colors": {
+        "background": "#0F0F3F",
+        "grid": "#4C4C7C",
+        "signal_on": "#1b80d0",
+        "arrow": "#E0C080",
+        "getter": "#E09250",
+        "bridge": "#6040D0",
+        "peg": "#60D040",
+        "power": "#F07040",
+        "not": "#e00190",
+        "or": "#e00090",
+        "and": "#e00090",
+        "xor": "#e00090",
+        "text": "#f0d080"
+      },
+      "sprites": [
+        "arrow",
+        "getter",
+        "bridge",
+        "peg",
+        "power",
+        "not",
+        "or",
+        "and",
+        "xor",
+        "text"
+      ],
+      "files": [
+        {
+          "path": "and.png",
+          "size": 822,
+          "sha256": "4d7060942c4efde8fe85e499c2416d235fa4f465be109141da01aada3a7c1a6c"
+        },
+        {
+          "path": "arrow.png",
+          "size": 822,
+          "sha256": "858561b88b02ae7a834bcac10f05e5e759eb9bbddf37db98ee9bdc84cd79783b"
+        },
+        {
+          "path": "bridge.png",
+          "size": 822,
+          "sha256": "858561b88b02ae7a834bcac10f05e5e759eb9bbddf37db98ee9bdc84cd79783b"
+        },
+        {
+          "path": "colors.json",
+          "size": 333,
+          "sha256": "2b58d789535b9fc2563be1aac22734c00736bf5ddd3872ba2989afc1a8ba025c"
+        },
+        {
+          "path": "getter.png",
+          "size": 822,
+          "sha256": "65cb70103b51734149aec188a1bfaec12a852c4f008995a5efe65508a07187b9"
+        },
+        {
+          "path": "not.png",
+          "size": 822,
+          "sha256": "bee7a1eadcac7e6445ed499fd08c6dbf55c3b547efc81643016211bd5268eb36"
+        },
+        {
+          "path": "or.png",
+          "size": 822,
+          "sha256": "5bbffaa065ecf5ab9129c2815b0dca828f9791d476e4b11938e612fa2d26094b"
+        },
+        {
+          "path": "peg.png",
+          "size": 822,
+          "sha256": "a0a0d9a0c26636469e4aee2eb2b860c8dd1003357d55a915e38f5625e87e9b3d"
+        },
+        {
+          "path": "power.png",
+          "size": 822,
+          "sha256": "fb8efad95cf19eb9c0c1a9b5e01d6ac097f938824c603972772588f5d06a5021"
+        },
+        {
+          "path": "text.png",
+          "size": 822,
+          "sha256": "e1bca123666215c7bdd8c8421744a241e16417b644db2b7897854b635b4dc24c"
+        },
+        {
+          "path": "xor.png",
+          "size": 822,
+          "sha256": "097304e68002c5483550b3e4ea591e9b9d72c9f3ce244fcc18317258ca030141"
+        }
+      ]
+    }
+  ]
+}

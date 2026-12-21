@@ -1,0 +1,10 @@
+{
+  "description": "8-битный UART-приёмник.",
+  "author": "DaHataaa",
+  "tags": [
+    "uart",
+    "8-бит"
+  ],
+  "version": 1,
+  "updated": "2026-12-21"
+}

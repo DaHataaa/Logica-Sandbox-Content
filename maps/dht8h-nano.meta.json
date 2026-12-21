@@ -1,0 +1,11 @@
+{
+  "description": "Компактный 8-битный процессор dht8h-nano.",
+  "author": "DaHataaa",
+  "tags": [
+    "процессор",
+    "8-бит",
+    "cpu"
+  ],
+  "version": 1,
+  "updated": "2026-12-21"
+}

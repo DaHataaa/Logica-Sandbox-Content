@@ -1,0 +1,196 @@
+{
+  "format": 1,
+  "id": "cmxpqia2h3",
+  "name": "Decoder_2_4",
+  "description": "",
+  "label": "DEC2_4",
+  "width": 11,
+  "height": 9,
+  "blocks": [
+    [
+      "bridge_fd",
+      "getter_fl",
+      "bridge_fd",
+      "getter_fl",
+      "bridge_fd",
+      "getter_fl",
+      "bridge_fd",
+      "arrow_fl",
+      "0",
+      "0",
+      "0"
+    ],
+    [
+      "bridge_fu",
+      "0",
+      "bridge_fu",
+      "0",
+      "bridge_fu",
+      "0",
+      "bridge_fu",
+      "0",
+      "0",
+      "0",
+      "0"
+    ],
+    [
+      "xor_fu",
+      "0",
+      "xor_fu",
+      "0",
+      "xor_fu",
+      "0",
+      "xor_fu",
+      "0",
+      "0",
+      "0",
+      "0"
+    ],
+    [
+      "and_fu",
+      "arrow_fl",
+      "and_fu",
+      "not_tl",
+      "and_fu",
+      "arrow_fl",
+      "and_tu",
+      "not_tl",
+      "bridge_fd",
+      "getter_fl",
+      "getter_fu"
+    ],
+    [
+      "arrow_fu",
+      "getter_fu",
+      "arrow_fu",
+      "getter_fu",
+      "not_tu",
+      "getter_fu",
+      "not_tu",
+      "getter_fu",
+      "bridge_fd",
+      "0",
+      "bridge_fl"
+    ],
+    [
+      "getter_fu",
+      "bridge_fl",
+      "getter_fu",
+      "bridge_fl",
+      "getter_fu",
+      "bridge_fl",
+      "getter_fu",
+      "bridge_fl",
+      "bridge_fr",
+      "bridge_fl",
+      "xor_fl"
+    ],
+    [
+      "bridge_fl",
+      "0",
+      "bridge_fl",
+      "0",
+      "bridge_fl",
+      "0",
+      "bridge_fl",
+      "arrow_fl",
+      "bridge_fr",
+      "bridge_fl",
+      "xor_fl"
+    ],
+    [
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "bridge_fu"
+    ],
+    [
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "bridge_fu"
+    ]
+  ],
+  "layerCount": 1,
+  "extraLayers": [],
+  "ports": [
+    {
+      "x": 0,
+      "y": 1,
+      "kind": "OUT",
+      "side": "TOP",
+      "order": 0,
+      "label": "d3"
+    },
+    {
+      "x": 2,
+      "y": 1,
+      "kind": "OUT",
+      "side": "TOP",
+      "order": 1,
+      "label": "d2"
+    },
+    {
+      "x": 4,
+      "y": 1,
+      "kind": "OUT",
+      "side": "TOP",
+      "order": 2,
+      "label": "d1"
+    },
+    {
+      "x": 6,
+      "y": 1,
+      "kind": "OUT",
+      "side": "TOP",
+      "order": 3,
+      "label": "d0"
+    },
+    {
+      "x": 10,
+      "y": 7,
+      "kind": "IN",
+      "side": "BOTTOM",
+      "order": 1,
+      "label": "a0"
+    },
+    {
+      "x": 10,
+      "y": 8,
+      "kind": "IN",
+      "side": "BOTTOM",
+      "order": 0,
+      "label": "a1"
+    },
+    {
+      "x": 10,
+      "y": 4,
+      "kind": "IN",
+      "side": "RIGHT",
+      "order": 1,
+      "label": "REV"
+    },
+    {
+      "x": 7,
+      "y": 0,
+      "kind": "IN",
+      "side": "RIGHT",
+      "order": 0,
+      "label": "INV"
+    }
+  ]
+}

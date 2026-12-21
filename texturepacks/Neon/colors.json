@@ -1,0 +1,16 @@
+{
+  "background": "#0F0F3F",
+  "grid": "#4C4C7C",
+  "signal_on": "#1b80d0",
+  "arrow": "#E0C080",
+  "getter": "#E09250",
+  "bridge": "#6040D0",
+  "peg": "#60D040",
+  "not": "#e00190",
+  "or": "#e00090",
+  "and": "#e00090",
+  "xor": "#e00090",
+  "power": "#F07040",
+  "text": "#f0d080",
+  "author": "Danila Khatuncev"
+}

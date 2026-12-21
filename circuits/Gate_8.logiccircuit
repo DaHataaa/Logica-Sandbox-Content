@@ -1,0 +1,206 @@
+{
+  "format": 1,
+  "id": "cmxpss5p84",
+  "name": "Gate_8",
+  "description": "",
+  "label": "GATE8",
+  "width": 9,
+  "height": 5,
+  "blocks": [
+    [
+      "bridge_fd",
+      "getter_fl",
+      "bridge_fd",
+      "getter_fl",
+      "bridge_fd",
+      "getter_fl",
+      "bridge_fd",
+      "0",
+      "bridge_fl"
+    ],
+    [
+      "bridge_fu",
+      "bridge_fu",
+      "bridge_fu",
+      "bridge_fu",
+      "bridge_fu",
+      "bridge_fu",
+      "bridge_fu",
+      "bridge_fu",
+      "arrow_fu"
+    ],
+    [
+      "and_fu",
+      "and_fu",
+      "and_fu",
+      "and_fu",
+      "and_fu",
+      "and_fu",
+      "and_fu",
+      "and_fu",
+      "getter_fu"
+    ],
+    [
+      "0",
+      "arrow_fu",
+      "getter_fl",
+      "arrow_fu",
+      "getter_fl",
+      "arrow_fu",
+      "getter_fl",
+      "arrow_fu",
+      "arrow_fl"
+    ],
+    [
+      "bridge_fu",
+      "bridge_fu",
+      "bridge_fu",
+      "bridge_fu",
+      "bridge_fu",
+      "bridge_fu",
+      "bridge_fu",
+      "bridge_fu",
+      "arrow_fu"
+    ]
+  ],
+  "layerCount": 1,
+  "extraLayers": [],
+  "ports": [
+    {
+      "x": 0,
+      "y": 1,
+      "kind": "OUT",
+      "side": "TOP",
+      "order": 0,
+      "label": "out7"
+    },
+    {
+      "x": 1,
+      "y": 1,
+      "kind": "OUT",
+      "side": "TOP",
+      "order": 1,
+      "label": "out6"
+    },
+    {
+      "x": 2,
+      "y": 1,
+      "kind": "OUT",
+      "side": "TOP",
+      "order": 2,
+      "label": "out5"
+    },
+    {
+      "x": 3,
+      "y": 1,
+      "kind": "OUT",
+      "side": "TOP",
+      "order": 3,
+      "label": "out4"
+    },
+    {
+      "x": 4,
+      "y": 1,
+      "kind": "OUT",
+      "side": "TOP",
+      "order": 4,
+      "label": "out3"
+    },
+    {
+      "x": 5,
+      "y": 1,
+      "kind": "OUT",
+      "side": "TOP",
+      "order": 5,
+      "label": "out2"
+    },
+    {
+      "x": 6,
+      "y": 1,
+      "kind": "OUT",
+      "side": "TOP",
+      "order": 6,
+      "label": "out1"
+    },
+    {
+      "x": 7,
+      "y": 1,
+      "kind": "OUT",
+      "side": "TOP",
+      "order": 7,
+      "label": "out0"
+    },
+    {
+      "x": 0,
+      "y": 4,
+      "kind": "IN",
+      "side": "BOTTOM",
+      "order": 0,
+      "label": "in7"
+    },
+    {
+      "x": 1,
+      "y": 4,
+      "kind": "IN",
+      "side": "BOTTOM",
+      "order": 1,
+      "label": "in6"
+    },
+    {
+      "x": 2,
+      "y": 4,
+      "kind": "IN",
+      "side": "BOTTOM",
+      "order": 2,
+      "label": "in5"
+    },
+    {
+      "x": 3,
+      "y": 4,
+      "kind": "IN",
+      "side": "BOTTOM",
+      "order": 3,
+      "label": "in4"
+    },
+    {
+      "x": 4,
+      "y": 4,
+      "kind": "IN",
+      "side": "BOTTOM",
+      "order": 4,
+      "label": "in3"
+    },
+    {
+      "x": 5,
+      "y": 4,
+      "kind": "IN",
+      "side": "BOTTOM",
+      "order": 5,
+      "label": "in2"
+    },
+    {
+      "x": 6,
+      "y": 4,
+      "kind": "IN",
+      "side": "BOTTOM",
+      "order": 6,
+      "label": "in1"
+    },
+    {
+      "x": 7,
+      "y": 4,
+      "kind": "IN",
+      "side": "BOTTOM",
+      "order": 7,
+      "label": "in0"
+    },
+    {
+      "x": 8,
+      "y": 4,
+      "kind": "IN",
+      "side": "RIGHT",
+      "order": 0,
+      "label": "EN"
+    }
+  ]
+}
