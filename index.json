@@ -32,36 +32,6 @@
       }
     },
     {
-      "id": "dht8h-nano",
-      "name": "dht8h-nano",
-      "title": "dht8h-nano",
-      "description": "Компактный 8-битный процессор dht8h-nano.",
-      "author": "DaHataaa",
-      "tags": [
-        "процессор",
-        "8-бит",
-        "cpu"
-      ],
-      "file": "maps/dht8h-nano.logicmap",
-      "size": 2848119,
-      "sha256": "1b623851e65841cf05273e967ee428bd60660d9feb4a243054f365416381f69b",
-      "version": 1,
-      "updated": "2026-12-21",
-      "preview": "previews/maps/dht8h-nano.png",
-      "stats": {
-        "width": 512,
-        "height": 512,
-        "layers": 5,
-        "logicGates": 1998,
-        "approxTransistors": 9812,
-        "arrows": 24906,
-        "pegs": 3532,
-        "powers": 166,
-        "texts": 154,
-        "totalBlocks": 30756
-      }
-    },
-    {
       "id": "dhtRISC8",
       "name": "dhtRISC8",
       "title": "dhtRISC8",
